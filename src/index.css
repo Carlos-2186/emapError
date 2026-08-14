@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-gb-dark:   #1a3a1e;
+  --color-gb-main:   #2d5a27;
+  --color-gb-mid:    #3d7535;
+  --color-gb-light:  #e8f5e3;
+  --color-gb-pale:   #f3faf0;
+  --color-gb-amber:  #c97d10;
+  --color-gb-red:    #b91c1c;
+  --color-gb-gold:   #d4a017;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background-color: #f3faf0;
+  color: #1a2e1a;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #a8c9a0; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7aaa70; }
+
+.field-input {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-family: 'DM Sans', sans-serif;
+  outline: none;
+  transition: border-color 0.15s;
+  background: white;
+}
+.field-input:focus { border-color: #2d5a27; }

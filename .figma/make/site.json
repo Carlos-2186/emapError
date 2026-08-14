@@ -1,0 +1,10 @@
+{
+  "description": "Streamline asset and service management for EMAP with a digital control system that tracks requests, delivery times, and correspondence efficiently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
