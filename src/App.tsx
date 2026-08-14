@@ -5,6 +5,8 @@ import { useState, useEffect } from "react"
 const PLAZO_MS = 5 * 60 * 1000 // 5 minutos en ms
 
 const OFICINAS = [
+  "shi cojudo??",
+  "lentes aldo",
   "Gerencia General",
   "Recursos Humanos",
   "Finanzas",
